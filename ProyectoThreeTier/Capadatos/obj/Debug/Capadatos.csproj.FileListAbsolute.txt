@@ -1,0 +1,6 @@
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\Capadatos\bin\Debug\Capadatos.dll
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\Capadatos\bin\Debug\Capadatos.pdb
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\Capadatos\obj\Debug\Capadatos.csproj.AssemblyReference.cache
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\Capadatos\obj\Debug\Capadatos.csproj.CoreCompileInputs.cache
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\Capadatos\obj\Debug\Capadatos.dll
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\Capadatos\obj\Debug\Capadatos.pdb

@@ -1,0 +1,9 @@
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\bin\Debug\Capadatos.dll
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\bin\Debug\Capadatos.pdb
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\obj\Debug\CapaNego.81B9D119.Up2Date
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\Users\ANUAR\Desktop\HERRAMIENTAS III\ProyectoThreeTier\CapaNegocio\obj\Debug\CapaNegocio.pdb
